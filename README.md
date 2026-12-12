@@ -23,7 +23,7 @@
     <img src="https://img.icons8.com/ios-filled/50/B794F6/linkedin.png" width="30" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://alchemy-kettlem.vercel.app/">
+  <a href="https://kettlem-portfolio.vercel.app/">
     <img src="https://cdn.simpleicons.org/googlechrome/B794F6" width="30" alt="Portfolio" />
   </a>
   &nbsp;&nbsp;
